@@ -8,7 +8,7 @@ providers with automatic failover. Admins get a console for policies, users, and
 logs, and every user gets a personal redaction report.
 
 The core rule is **fail closed**: if policies cannot be loaded, none are active, or the
-redactor is unreachable, the message is rejected. Unredacted text is never forwarded.
+redactor is unreachabble, the message is rejected. Unredacted text is never forwarded.
 
 ---
 
